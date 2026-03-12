@@ -28,7 +28,7 @@ BOLD='\033[1m'
 RESET='\033[0m'
 
 # Flags
-CONFIG_MODE=false
+CONFIG_MODE=true
 STOP_MODE=false
 UNINSTALL_MODE=false
 
@@ -269,21 +269,17 @@ USAGE:
     curl -fsSL https://raw.githubusercontent.com/netadminhub/mikrotik-grafana/main/setup.sh | bash
 
 OPTIONS:
-    --config      Interactive configuration (recommended)
     --stop        Stop all running containers
     --uninstall   Remove everything
     --help        Show this help
 
 QUICK START:
-    # Automatic (uses defaults)
+    # Interactive installation (default)
     curl -fsSL https://raw.githubusercontent.com/netadminhub/mikrotik-grafana/main/setup.sh | bash
-
-    # Interactive (recommended)
-    curl -fsSL https://raw.githubusercontent.com/netadminhub/mikrotik-grafana/main/setup.sh | bash -s -- --config
 
 AFTER INSTALLATION:
     1. Open http://localhost:3000
-    2. Login: admin / mikrotik
+    2. Login with credentials you set
     3. Import: Mikrotik-VPN-Bandwidth-Monitor.json
 
 MORE INFO:
@@ -295,7 +291,6 @@ EOF
 # Parse arguments
 while [[ $# -gt 0 ]]; do
     case "$1" in
-        --config) CONFIG_MODE=true; shift ;;
         --stop) STOP_MODE=true; shift ;;
         --uninstall) UNINSTALL_MODE=true; shift ;;
         --help|-h) show_help; exit 0 ;;

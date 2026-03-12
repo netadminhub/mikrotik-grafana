@@ -53,16 +53,10 @@ Perfect for:
 curl -fsSL https://raw.githubusercontent.com/netadminhub/mikrotik-grafana/main/setup.sh | bash
 ```
 
-### **Interactive Setup (Recommended)**
-
-```bash
-curl -fsSL https://raw.githubusercontent.com/netadminhub/mikrotik-grafana/main/setup.sh | bash -s -- --config
-```
-
-This will:
+The script will automatically:
 1. Clone the repository
 2. Ask for your Mikrotik IP address
-3. Optionally change Grafana credentials
+3. Ask for Grafana credentials (or use defaults)
 4. Start all services automatically
 
 ---
