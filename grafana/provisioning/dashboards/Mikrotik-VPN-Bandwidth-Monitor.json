@@ -89,7 +89,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${DS_PROMETHEUS}"
+        "uid": "Prometheus"
       },
       "description": "Total active VPN connections",
       "fieldConfig": {
@@ -145,7 +145,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": false,
           "expr": "count(ifOperStatus{instance=\"$instance\", ifName=~\"(?i).*ovpn.*|.*l2tp.*|.*pptp.*|.*sstp.*|.*ppp.*|.*vpn.*\"} == 1)",
@@ -162,7 +162,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${DS_PROMETHEUS}"
+        "uid": "Prometheus"
       },
       "description": "Total download bandwidth (all VPN users)",
       "fieldConfig": {
@@ -219,7 +219,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": false,
           "expr": "sum(irate(ifHCInOctets{instance=\"$instance\", ifName=~\"(?i).*ovpn.*|.*l2tp.*|.*pptp.*|.*sstp.*|.*ppp.*|.*vpn.*\"}[$__rate_interval])*8)",
@@ -236,7 +236,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${DS_PROMETHEUS}"
+        "uid": "Prometheus"
       },
       "description": "Total upload bandwidth (all VPN users)",
       "fieldConfig": {
@@ -293,7 +293,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": false,
           "expr": "sum(irate(ifHCOutOctets{instance=\"$instance\", ifName=~\"(?i).*ovpn.*|.*l2tp.*|.*pptp.*|.*sstp.*|.*ppp.*|.*vpn.*\"}[$__rate_interval])*8)",
@@ -310,7 +310,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${DS_PROMETHEUS}"
+        "uid": "Prometheus"
       },
       "description": "Combined bandwidth usage",
       "fieldConfig": {
@@ -367,7 +367,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": false,
           "expr": "sum(irate(ifHCInOctets{instance=\"$instance\", ifName=~\"(?i).*ovpn.*|.*l2tp.*|.*pptp.*|.*sstp.*|.*ppp.*|.*vpn.*\"}[$__rate_interval])*8) + sum(irate(ifHCOutOctets{instance=\"$instance\", ifName=~\"(?i).*ovpn.*|.*l2tp.*|.*pptp.*|.*sstp.*|.*ppp.*|.*vpn.*\"}[$__rate_interval])*8)",
@@ -384,7 +384,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${DS_PROMETHEUS}"
+        "uid": "Prometheus"
       },
       "description": "System uptime",
       "fieldConfig": {
@@ -433,7 +433,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": true,
           "expr": "sysUpTime{instance='$instance'}/100",
@@ -461,7 +461,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${DS_PROMETHEUS}"
+        "uid": "Prometheus"
       },
       "description": "Real-time bandwidth usage per VPN user",
       "fieldConfig": {
@@ -593,7 +593,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": false,
           "expr": "irate(ifHCInOctets{instance=\"$instance\", ifName=~\"(?i).*ovpn.*|.*l2tp.*|.*pptp.*|.*sstp.*|.*ppp.*|.*vpn.*\"}[$__rate_interval])*8",
@@ -607,7 +607,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": false,
           "expr": "irate(ifHCOutOctets{instance=\"$instance\", ifName=~\"(?i).*ovpn.*|.*l2tp.*|.*pptp.*|.*sstp.*|.*ppp.*|.*vpn.*\"}[$__rate_interval])*8",
@@ -667,7 +667,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${DS_PROMETHEUS}"
+        "uid": "Prometheus"
       },
       "description": "VPN bandwidth over time - stacked view shows total usage per user",
       "fieldConfig": {
@@ -743,7 +743,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": true,
           "expr": "irate(ifHCInOctets{instance=\"$instance\", ifName=~\"(?i).*ovpn.*|.*l2tp.*|.*pptp.*|.*sstp.*|.*ppp.*|.*vpn.*\"}[$__rate_interval])*8",
@@ -756,7 +756,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": true,
           "expr": "irate(ifHCOutOctets{instance=\"$instance\", ifName=~\"(?i).*ovpn.*|.*l2tp.*|.*pptp.*|.*sstp.*|.*ppp.*|.*vpn.*\"}[$__rate_interval])*8",
@@ -786,7 +786,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${DS_PROMETHEUS}"
+        "uid": "Prometheus"
       },
       "description": "CPU load",
       "fieldConfig": {
@@ -843,7 +843,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": true,
           "expr": "avg(hrProcessorLoad{instance='$instance'})",
@@ -859,7 +859,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${DS_PROMETHEUS}"
+        "uid": "Prometheus"
       },
       "description": "RAM usage",
       "fieldConfig": {
@@ -916,7 +916,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": true,
           "expr": "(hrStorageUsed{hrStorageIndex='65536',instance='$instance'} * 100)/(hrStorageSize{hrStorageIndex='65536',instance='$instance'})",
@@ -932,7 +932,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${DS_PROMETHEUS}"
+        "uid": "Prometheus"
       },
       "description": "CPU temperature",
       "fieldConfig": {
@@ -993,7 +993,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": true,
           "expr": "mtxrHlProcessorTemperature{instance='$instance'}/10 or mtxrHlTemperature{instance='$instance'}/10",
@@ -1009,7 +1009,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${DS_PROMETHEUS}"
+        "uid": "Prometheus"
       },
       "description": "Device status",
       "fieldConfig": {
@@ -1090,7 +1090,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": true,
           "expr": "hrDeviceStatus{instance='$instance', hrDeviceIndex=\"1\"}",
@@ -1106,7 +1106,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${DS_PROMETHEUS}"
+        "uid": "Prometheus"
       },
       "description": "Router model",
       "fieldConfig": {
@@ -1154,7 +1154,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": true,
           "expr": "sysDescr{instance='$instance'}",
@@ -1171,7 +1171,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${DS_PROMETHEUS}"
+        "uid": "Prometheus"
       },
       "description": "System resources over time",
       "fieldConfig": {
@@ -1286,7 +1286,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": true,
           "expr": "avg(hrProcessorLoad{instance='$instance'})",
@@ -1297,7 +1297,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": true,
           "expr": "(hrStorageUsed{hrStorageIndex='65536',instance='$instance'} * 100)/(hrStorageSize{hrStorageIndex='65536',instance='$instance'})",
@@ -1313,7 +1313,7 @@
     {
       "datasource": {
         "type": "prometheus",
-        "uid": "${DS_PROMETHEUS}"
+        "uid": "Prometheus"
       },
       "description": "All network interfaces bandwidth",
       "fieldConfig": {
@@ -1426,7 +1426,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": false,
           "expr": "irate(ifHCInOctets{instance=\"$instance\"}[$__rate_interval])*8",
@@ -1440,7 +1440,7 @@
         {
           "datasource": {
             "type": "prometheus",
-            "uid": "${DS_PROMETHEUS}"
+            "uid": "Prometheus"
           },
           "exemplar": false,
           "expr": "irate(ifHCOutOctets{instance=\"$instance\"}[$__rate_interval])*8",
@@ -1513,7 +1513,7 @@
         "current": {},
         "datasource": {
           "type": "prometheus",
-          "uid": "${DS_PROMETHEUS}"
+          "uid": "Prometheus"
         },
         "definition": "label_values(sysUpTime, instance)",
         "hide": 0,
