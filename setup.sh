@@ -9,8 +9,9 @@
 #   Usage:
 #       curl -fsSL https://raw.githubusercontent.com/netadminhub/mikrotik-grafana/main/setup.sh | bash
 #
-#   Interactive setup:
-#       curl -fsSL https://raw.githubusercontent.com/netadminhub/mikrotik-grafana/main/setup.sh | bash -s -- --config
+#   Created by Ramtin Rahmani Nejad
+#   https://github.com/netadminhub
+#   https://netadminhub.com
 #
 ###############################################################################
 
@@ -59,7 +60,7 @@ ask_confirm() {
     fi
 
     echo -ne "${BLUE}${BOLD}?${RESET} $prompt "
-    read -r response
+    read -r response </dev/tty
 
     if [[ -z "$response" ]]; then
         response="$default"
@@ -132,7 +133,7 @@ configure_mikrotik_ip() {
 
     local new_ip
     echo -ne "Enter Mikrotik IP address [${current_ip}]: "
-    read -r new_ip
+    read -r new_ip </dev/tty
 
     if [[ -z "$new_ip" ]]; then
         new_ip="$current_ip"
@@ -163,9 +164,9 @@ configure_grafana() {
     else
         echo ""
         echo -ne "Enter username [admin]: "
-        read -r new_user
+        read -r new_user </dev/tty
         echo -ne "Enter password [mikrotik]: "
-        read -rs new_pass
+        read -rs new_pass </dev/tty
         echo ""
 
         if [[ -n "$new_user" ]]; then
@@ -233,7 +234,8 @@ print_summary() {
     echo "     - Upload: Mikrotik-VPN-Bandwidth-Monitor.json"
     echo "     - Select Prometheus datasource"
     echo ""
-    echo -e "${DIM}  Docs: https://github.com/netadminhub/mikrotik-grafana${RESET}"
+    echo -e "${DIM}  Created by Ramtin Rahmani Nejad${RESET}"
+    echo -e "${DIM}  https://github.com/netadminhub/mikrotik-grafana${RESET}"
     echo ""
 }
 
@@ -283,7 +285,12 @@ AFTER INSTALLATION:
     3. Import: Mikrotik-VPN-Bandwidth-Monitor.json
 
 MORE INFO:
-    https://github.com/netadminhub/mikrotik-grafana
+    GitHub: https://github.com/netadminhub/mikrotik-grafana
+    Website: https://netadminhub.com
+    YouTube: https://youtube.com/@netadminhub
+
+CREATED BY:
+    Ramtin Rahmani Nejad
 
 EOF
 }

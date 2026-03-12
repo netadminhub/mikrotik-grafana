@@ -306,11 +306,11 @@ If you find this project useful, consider supporting:
 
 ## 🔗 Links
 
-- **GitHub**: https://github.com/netadminhub/mikrotik-grafana
-- **Mikrotik**: https://mikrotik.com
-- **Grafana**: https://grafana.com
-- **Prometheus**: https://prometheus.io
-- **SNMP Exporter**: https://github.com/prometheus/snmp_exporter
+- **GitHub**: https://github.com/netadminhub
+- **Website**: https://netadminhub.com
+- **YouTube**: https://youtube.com/@netadminhub
+- **Instagram**: https://instagram.com/netadminhub
+- **X (Twitter)**: https://x.com/netadminhub
 
 ---
 
@@ -323,7 +323,9 @@ If you find this project useful, consider supporting:
 
 <div align="center">
 
-**Made with ❤️ for the Mikrotik Community**
+**Created by Ramtin Rahmani Nejad**
+
+Made with ❤️ for the Network & DevOps Community
 
 ⭐ Star this repo if you find it useful!
 
