@@ -7,17 +7,17 @@
 #   One-command installation for Mikrotik VPN monitoring dashboard
 #
 #   Usage:
-#       curl -fsSL https://raw.githubusercontent.com/IgorKha/Grafana-Mikrotik/master/setup.sh | bash
+#       curl -fsSL https://raw.githubusercontent.com/netadminhub/mikrotik-grafana/main/setup.sh | bash
 #
 #   Interactive setup:
-#       curl -fsSL https://raw.githubusercontent.com/IgorKha/Grafana-Mikrotik/master/setup.sh | bash -s -- --config
+#       curl -fsSL https://raw.githubusercontent.com/netadminhub/mikrotik-grafana/main/setup.sh | bash -s -- --config
 #
 ###############################################################################
 
 set -e
 
-REPO_NAME="Grafana-Mikrotik"
-REPO_URL="https://github.com/IgorKha/${REPO_NAME}.git"
+REPO_NAME="mikrotik-grafana"
+REPO_URL="https://github.com/netadminhub/mikrotik-grafana.git"
 
 # Colors
 RED='\033[0;31m'
@@ -233,7 +233,7 @@ print_summary() {
     echo "     - Upload: Mikrotik-VPN-Bandwidth-Monitor.json"
     echo "     - Select Prometheus datasource"
     echo ""
-    echo -e "${DIM}  Docs: https://github.com/IgorKha/Grafana-Mikrotik${RESET}"
+    echo -e "${DIM}  Docs: https://github.com/netadminhub/mikrotik-grafana${RESET}"
     echo ""
 }
 
@@ -266,7 +266,7 @@ show_help() {
 Grafana Mikrotik VPN Monitor - Setup Script
 
 USAGE:
-    curl -fsSL https://raw.githubusercontent.com/IgorKha/Grafana-Mikrotik/master/setup.sh | bash
+    curl -fsSL https://raw.githubusercontent.com/netadminhub/mikrotik-grafana/main/setup.sh | bash
 
 OPTIONS:
     --config      Interactive configuration (recommended)
@@ -276,10 +276,10 @@ OPTIONS:
 
 QUICK START:
     # Automatic (uses defaults)
-    curl -fsSL https://raw.githubusercontent.com/IgorKha/Grafana-Mikrotik/master/setup.sh | bash
+    curl -fsSL https://raw.githubusercontent.com/netadminhub/mikrotik-grafana/main/setup.sh | bash
 
     # Interactive (recommended)
-    curl -fsSL https://raw.githubusercontent.com/IgorKha/Grafana-Mikrotik/master/setup.sh | bash -s -- --config
+    curl -fsSL https://raw.githubusercontent.com/netadminhub/mikrotik-grafana/main/setup.sh | bash -s -- --config
 
 AFTER INSTALLATION:
     1. Open http://localhost:3000
@@ -287,7 +287,7 @@ AFTER INSTALLATION:
     3. Import: Mikrotik-VPN-Bandwidth-Monitor.json
 
 MORE INFO:
-    https://github.com/IgorKha/Grafana-Mikrotik
+    https://github.com/netadminhub/mikrotik-grafana
 
 EOF
 }

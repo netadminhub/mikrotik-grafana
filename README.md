@@ -1,9 +1,10 @@
 # 🚀 Grafana Mikrotik VPN Monitor
 
-> **Professional VPN Server Monitoring Dashboard for Mikrotik RouterOS**  
+> **Professional VPN Server Monitoring Dashboard for Mikrotik RouterOS**
 > Real-time visibility into VPN users, bandwidth consumption, and system resources.
 
 ![Dashboard Preview](readme/screen.png)
+![System Resources](readme/system.png)
 
 ---
 
@@ -49,13 +50,13 @@ Perfect for:
 ### **Install & Run**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/IgorKha/Grafana-Mikrotik/master/setup.sh | bash
+curl -fsSL https://raw.githubusercontent.com/netadminhub/mikrotik-grafana/main/setup.sh | bash
 ```
 
 ### **Interactive Setup (Recommended)**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/IgorKha/Grafana-Mikrotik/master/setup.sh | bash -s -- --config
+curl -fsSL https://raw.githubusercontent.com/netadminhub/mikrotik-grafana/main/setup.sh | bash -s -- --config
 ```
 
 This will:
@@ -71,8 +72,8 @@ This will:
 ### **1. Clone Repository**
 
 ```bash
-git clone https://github.com/IgorKha/Grafana-Mikrotik.git
-cd Grafana-Mikrotik
+git clone https://github.com/netadminhub/mikrotik-grafana.git
+cd mikrotik-grafana
 ```
 
 ### **2. Configure Mikrotik IP**
@@ -129,44 +130,6 @@ docker compose up -d
     name=public \
     addresses=192.168.0.0/16 \
     security=authorized
-```
-
----
-
-## 📁 Dashboard Files
-
-| Dashboard | Description |
-|-----------|-------------|
-| `Mikrotik-VPN-Bandwidth-Monitor.json` | **NEW** - VPN-focused dashboard (recommended) |
-| `Mikrotik-snmp-prometheus.json` | Original comprehensive dashboard |
-
-### **Import Dashboard to Grafana**
-
-1. Open Grafana (http://localhost:3000)
-2. Go to **Dashboards → Import**
-3. Upload the JSON file
-4. Select Prometheus datasource
-5. Click **Import**
-
-Or use Grafana Cloud:
-- Dashboard ID: **14420**
-- URL: https://grafana.com/grafana/dashboards/14420
-
----
-
-## 🛠️ Script Commands
-
-The `setup.sh` script supports these options:
-
-```bash
-# Interactive configuration
-bash setup.sh --config
-
-# Stop all containers
-bash setup.sh --stop
-
-# Show help
-bash setup.sh --help
 ```
 
 ---
@@ -349,8 +312,7 @@ If you find this project useful, consider supporting:
 
 ## 🔗 Links
 
-- **GitHub**: https://github.com/IgorKha/Grafana-Mikrotik
-- **Grafana Dashboard**: https://grafana.com/grafana/dashboards/14420
+- **GitHub**: https://github.com/netadminhub/mikrotik-grafana
 - **Mikrotik**: https://mikrotik.com
 - **Grafana**: https://grafana.com
 - **Prometheus**: https://prometheus.io
@@ -360,8 +322,8 @@ If you find this project useful, consider supporting:
 
 ## 📧 Contact
 
-- **Issues**: https://github.com/IgorKha/Grafana-Mikrotik/issues
-- **Discussions**: https://github.com/IgorKha/Grafana-Mikrotik/discussions
+- **Issues**: https://github.com/netadminhub/mikrotik-grafana/issues
+- **Discussions**: https://github.com/netadminhub/mikrotik-grafana/discussions
 
 ---
 
