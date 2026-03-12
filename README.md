@@ -3,11 +3,6 @@
 > **Professional VPN Server Monitoring Dashboard for Mikrotik RouterOS**
 > Real-time visibility into VPN users, bandwidth consumption, and system resources.
 
-![mikrotik-grafana1-netadminhub com](https://github.com/user-attachments/assets/9125213d-2fbc-452d-b542-3175acf5f2db)
-![mikrotik-grafana2-netadminhub com](https://github.com/user-attachments/assets/cff3bed9-c32c-4805-8d12-4c4621f12e7e)
-
-
-
 ![Dashboard Preview](readme/screen.png)
 ![System Resources](readme/system.png)
 
